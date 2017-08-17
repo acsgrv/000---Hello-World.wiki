@@ -7,6 +7,7 @@ This wiki page has been updated.
 
 1. Updated readme file
 1. number 2?
+1.     dOES IT HAVE SUBnUMBERS
 
 aaa
 dddd
@@ -14,4 +15,5 @@ dddd
 
 * now
 *   doing 
-*         Bullets
+*Bullets
+*          Is this shaded??
